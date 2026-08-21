@@ -217,50 +217,82 @@ O diagrama abaixo apresenta os principais atores e casos de uso do Sistema de De
 left to right direction
 
 actor "Cidadão" as C
+
 actor "Funcionário" as F
+
 actor "Administrador" as A
+
 
 rectangle "Sistema de Denúncias de Problemas Urbanos" {
 
+
   usecase "Cadastrar-se" as UC1
+
   usecase "Realizar login" as UC2
+
   usecase "Registrar denúncia" as UC3
+
   usecase "Anexar fotografia" as UC4
+
   usecase "Consultar denúncia" as UC5
+
   usecase "Acompanhar status" as UC6
+
   usecase "Editar dados pessoais" as UC7
 
   usecase "Consultar denúncias" as UC8
+
   usecase "Analisar denúncia" as UC9
+
   usecase "Alterar status" as UC10
+
   usecase "Encaminhar denúncia" as UC11
+
   usecase "Consultar histórico" as UC12
 
   usecase "Gerenciar usuários" as UC13
+
   usecase "Gerenciar categorias" as UC14
+
   usecase "Gerenciar funcionários" as UC15
+
 }
 
 C --> UC1
+
 C --> UC2
+
 C --> UC3
+
 C --> UC5
+
 C --> UC6
+
 C --> UC7
 
 UC3 .> UC4 : <<include>>
 
 F --> UC2
+
 F --> UC8
+
 F --> UC9
+
 F --> UC10
+
 F --> UC11
+
 F --> UC12
 
 A --> UC2
+
 A --> UC13
+
 A --> UC14
+
 A --> UC15
+
+
 A --> UC8
 
 @enduml
