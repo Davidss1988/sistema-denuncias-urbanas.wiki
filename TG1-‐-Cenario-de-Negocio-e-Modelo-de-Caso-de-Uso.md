@@ -211,6 +211,7 @@ O diagrama abaixo apresenta os principais atores e casos de uso do Sistema de De
 
 <img width="537" height="1130" alt="diagrama-caso-de-uso" src="https://github.com/user-attachments/assets/a4000d85-3435-4a0f-b880-772af394dc75" />
 
+
 @startuml
 
 left to right direction
