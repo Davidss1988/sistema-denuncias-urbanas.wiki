@@ -60,6 +60,10 @@ O diagrama de domínio apresenta as principais classes do Sistema de Denúncias 
 <img width="1174" height="728" alt="print1" src="https://github.com/user-attachments/assets/dfc658c2-dc3f-484b-8eb8-8670c1e2cfa9" />
 
 
+## 4. Prototipação
+
+
+
 
 
 
