@@ -52,4 +52,12 @@ A classe **Denúncia** foi considerada a principal classe do domínio, pois repr
 
 Os relacionamentos foram definidos a partir das funções do sistema. Por exemplo, o cidadão registra uma denúncia, a denúncia possui uma categoria e uma localização, e o funcionário pode analisar e atualizar seu status.
 
+## 3. Diagrama de Domínio
+
+O diagrama de domínio apresenta as principais classes do Sistema de Denúncias de Problemas Urbanos, seus atribu
+<img width="1174" height="728" alt="print1" src="https://github.com/user-attachments/assets/dfc658c2-dc3f-484b-8eb8-8670c1e2cfa9" />
+tos e os relacionamentos entre elas.
+
+
+
 
