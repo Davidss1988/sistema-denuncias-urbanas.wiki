@@ -191,6 +191,12 @@ O protótipo apresenta as principais interações do cidadão com o sistema, des
 <img width="625" height="757" alt="telaadministrador2" src="https://github.com/user-attachments/assets/8772f2b2-15f0-4345-89fc-4231a94cb396" />
 
 
+## 5. Link do Protótipo
+
+O protótipo interativo foi desenvolvido no Figma e pode ser acessado pelo link abaixo:
+
+
+
 
 
 
