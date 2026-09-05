@@ -196,6 +196,10 @@ O protótipo apresenta as principais interações dos usuários com o sistema, c
 
 O protótipo interativo foi desenvolvido no Figma e pode ser acessado pelo link abaixo:
 
+https://www.figma.com/proto/akA6PGndIdjZLjGrkSheX0/Sem-t%C3%ADtulo?node-id=1-2&t=nIRZba4SEXbZtL2j-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2&show-proto-sidebar=1
+
+https://www.figma.com/design/akA6PGndIdjZLjGrkSheX0/Sem-t%C3%ADtulo?node-id=0-1&t=mJBoBPt9mfdPcLOu-1
+
 
 
 
