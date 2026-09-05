@@ -54,9 +54,11 @@ Os relacionamentos foram definidos a partir das funções do sistema. Por exempl
 
 ## 3. Diagrama de Domínio
 
-O diagrama de domínio apresenta as principais classes do Sistema de Denúncias de Problemas Urbanos, seus atributos
+O diagrama de domínio apresenta as principais classes do Sistema de Denúncias de Problemas Urbanos, seus atributos e os relacionamentos entre elas.
+
+
 <img width="1595" height="840" alt="printtt123" src="https://github.com/user-attachments/assets/e8d47683-0ee0-4f2d-8d8b-ccf5bb5b310c" />
- e os relacionamentos entre elas.
+
 
 
 
