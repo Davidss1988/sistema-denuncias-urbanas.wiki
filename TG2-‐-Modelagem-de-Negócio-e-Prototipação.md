@@ -41,6 +41,7 @@ Foram identificadas as seguintes classes principais:
 * Um **Funcionário** pode atualizar o status de uma **Denúncia**.
 * Um **Administrador** pode gerenciar os usuários do sistema.
 * Um **Administrador** pode gerenciar as categorias utilizadas pelas denúncias.
+- Um **Administrador** pode gerenciar os **Funcionários** do sistema.
 
 ## 2. Descrição de como a modelagem foi realizada
 
@@ -65,7 +66,7 @@ O diagrama de domínio apresenta as principais classes do Sistema de Denúncias 
 
 A prototipação foi desenvolvida no Figma com o objetivo de representar as principais telas e a navegabilidade do Sistema de Denúncias de Problemas Urbanos.
 
-O protótipo apresenta as principais interações do cidadão com o sistema, desde o acesso até o registro e acompanhamento de uma denúncia.
+O protótipo apresenta as principais interações dos usuários com o sistema, considerando os perfis de cidadão, funcionário e administrador.
 
 
 ### 4.1 Tela 01 – Início
