@@ -195,15 +195,22 @@ Os requisitos funcionais descrevem as funcionalidades que o sistema deve disponi
 
 ---
 
-# 4. Regras de Negócio
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+ID | Regra | Mutabilidade | Fonte
+-- | -- | -- | --
+RN01 | Uma denúncia deve ser registrada por um cidadão cadastrado no sistema. | Baixa. Regra relacionada ao funcionamento básico do sistema. | Requisito do sistema.
+RN02 | Toda denúncia deve possuir uma categoria para identificar o tipo de problema urbano informado. | Média. As categorias podem ser alteradas pelo administrador. | Requisito do sistema.
+RN03 | Toda denúncia deve possuir uma localização para identificar o local do problema informado. | Baixa. A localização é necessária para o registro da ocorrência. | Requisito do sistema.
+RN04 | Uma denúncia pode possuir fotografias para auxiliar na identificação do problema urbano. | Média. O uso de fotografias pode ser alterado conforme as necessidades do sistema. | Requisito do sistema.
+RN05 | Uma denúncia deve possuir um status para permitir o acompanhamento de sua situação. | Média. Os status podem ser atualizados durante o atendimento da denúncia. | Requisito do sistema.
+RN06 | As alterações realizadas em uma denúncia devem ser registradas no histórico. | Baixa. O histórico é necessário para manter o registro das alterações. | Requisito do sistema.
+RN07 | O funcionário é responsável por analisar e atualizar as denúncias recebidas. | Média. As responsabilidades podem ser alteradas conforme a organização dos setores responsáveis. | Regra do negócio.
+RN08 | O funcionário pode encaminhar uma denúncia para o setor responsável pelo atendimento. | Média. O encaminhamento depende da organização dos setores responsáveis. | Regra do negócio.
+RN09 | O cidadão pode consultar e acompanhar somente suas próprias denúncias. | Baixa. Regra relacionada à segurança e privacidade das informações. | Regra do sistema.
+RN10 | O administrador é responsável pelo gerenciamento de usuários, funcionários e categorias. | Média. As responsabilidades podem ser alteradas conforme a organização do sistema. | Regra do negócio.
 
-- Uma denúncia deve ser registrada por um cidadão cadastrado no sistema.
-- Toda denúncia deve possuir uma categoria.
-- Toda denúncia deve possuir uma localização.
-- Uma denúncia pode possuir fotografias para auxiliar na identificação do problema.
-- Uma denúncia deve possuir um status para permitir seu acompanhamento.
-- As alterações realizadas em uma denúncia devem fazer parte de seu histórico.
-- O funcionário é responsável por analisar e atualizar as denúncias.
-- O funcionário pode encaminhar uma denúncia para o setor responsável.
-- O cidadão pode consultar e acompanhar suas próprias denúncias.
-- O administrador é responsável pelo gerenciamento de usuários, funcionários e categorias.
+</body></html><!--EndFragment-->
+</body>
+</html>
