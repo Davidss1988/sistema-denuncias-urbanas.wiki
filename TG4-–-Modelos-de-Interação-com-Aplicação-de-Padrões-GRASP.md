@@ -18,7 +18,9 @@ O fluxo contempla o preenchimento dos dados, a validação das informações, a 
 
 
 <img width="1920" height="917" alt="Captura de tela 2026-10-24 093007" src="https://github.com/user-attachments/assets/64bee500-dd07-4b1b-9e22-a303159d352a" />
-<img width="1920" height="1080" alt="Captura de tela 2026-10-24 093235" src="https://github.com/user-attachments/assets/e03ebb66-668d-4a54-9284-92a66c7adc22" />
+
+
+<img width="1884" height="620" alt="Captura de tela 2026-10-24 093235" src="https://github.com/user-attachments/assets/ff32dddc-2aab-4a4c-b9c7-b1cc568cbec1" />
 
 ## 3. Aplicação dos Padrões GRASP
 
